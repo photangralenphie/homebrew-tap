@@ -1,6 +1,6 @@
 cask "mymedia" do
   version "3.1.0"
-  sha256 "0cd7e3e566299b33b1300020b5143c3f6063a8d9046eca7244d94d94c5acbb53"
+  sha256 "sha256:f60cb16da528572ac1a42cff1872cf036d6ab1e86fd15bfc400a07660421129d"
 
   url "https://github.com/photangralenphie/MyMedia/releases/download/v#{version}/MyMedia-v#{version}.dmg"
   name "MyMedia"
